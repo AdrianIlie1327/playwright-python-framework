@@ -1,0 +1,2 @@
+16:29:19 [32mINFO    [0m framework.api.base_client: POST https://dummyjson.com/auth/login -> 200
+16:29:19 [32mINFO    [0m framework.api.base_client: GET https://dummyjson.com/auth/me -> 200
