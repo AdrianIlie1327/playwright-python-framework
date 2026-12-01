@@ -1,0 +1,11 @@
+201 Created
+https://dummyjson.com/products/add
+
+{
+  "id": 195,
+  "title": "QA Order 4382",
+  "price": 260,
+  "description": "Back teach management one cultural.",
+  "brand": "Howard-Taylor",
+  "category": "qa-automation"
+}
