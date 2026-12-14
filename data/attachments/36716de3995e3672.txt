@@ -1,1 +1,0 @@
-21:39:26 [32mINFO    [0m framework.api.base_client: GET https://dummyjson.com/products?limit=10&skip=10 -> 200
