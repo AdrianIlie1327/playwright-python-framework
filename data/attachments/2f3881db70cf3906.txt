@@ -1,1 +1,0 @@
-11:24:56 [32mINFO    [0m framework.api.base_client: GET https://dummyjson.com/products/999999 -> 404
